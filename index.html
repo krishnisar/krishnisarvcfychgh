@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KRISH NISAR ~~CV</title>
+  <style>
+    :root {
+      --primary: #268ebe;
+      --primary-gradient: linear-gradient(135deg, #7decff 0%, #4f46e5 100%);
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --radius: 12px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, sans-serif; background-color: var(--bg); color: var(--text); line-height: 1.6; padding: 2rem 1rem; }
+
+    .resume-card {
+      max-width: 900px;
+      margin: 0 auto;
+      background: var(--surface);
+      border-radius: var(--radius);
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.01);
+      overflow: hidden;
+    }
+
+    /* Hero Banner */
+    header {
+      background: var(--primary-gradient);
+      color: white;
+      padding: 3rem 2.5rem;
+      position: relative;
+    }
+
+    header h1 { font-size: 2.25rem; font-weight: 800; letter-spacing: -0.025em; }
+    header .title { font-size: 1.15rem; color: #e0e7ff; font-weight: 500; margin-top: 0.25rem; }
+    
+    .contact-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      margin-top: 1.5rem;
+      font-size: 0.9rem;
+      color: #c7d2fe;
+    }
+
+    .contact-bar a { color: white; text-decoration: none; font-weight: 500; border-bottom: 1px transparent dashed; transition: border 0.2s; }
+    .contact-bar a:hover { border-color: white; }
+
+    /* Grid Layout */
+    .grid { display: grid; grid-template-columns: 2fr 1fr; gap: 2.5rem; padding: 2.5rem; }
+    @media (max-width: 768px) { .grid { grid-template-columns: 1fr; } }
+
+    /* Content Styling */
+    h2 { font-size: 1.1rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--primary); margin-bottom: 1.25rem; display: flex; align-items: center; gap: 0.5rem; }
+    h2::after { content: ''; flex: 1; height: 1px; background: var(--border); }
+
+    .job { margin-bottom: 1.75rem; position: relative; }
+    .job-header { display: flex; justify-content: space-between; align-items: baseline; }
+    .company { font-weight: 700; font-size: 1.05rem; }
+    .date { font-size: 0.85rem; color: var(--muted); font-weight: 500; }
+    .role { color: var(--primary); font-size: 0.95rem; font-weight: 600; margin-bottom: 0.5rem; }
+    
+    ul { list-style: none; }
+    ul li { position: relative; padding-left: 1.25rem; margin-bottom: 0.4rem; font-size: 0.95rem; color: #334155; }
+    ul li::before { content: '•'; color: var(--primary); position: absolute; left: 0; font-weight: bold; }
+
+    /* Skill Badges */
+    .badges { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .badge { background: #eef2ff; color: var(--primary); font-size: 0.825rem; font-weight: 600; padding: 0.35rem 0.75rem; border-radius: 20px; transition: transform 0.2s; }
+    .badge:hover { transform: translateY(-2px); }
+
+    .edu-item { margin-bottom: 1.25rem; }
+    .edu-degree { font-weight: 700; font-size: 0.95rem; }
+    .edu-school { font-size: 0.875rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+
+  <main class="resume-card">
+    <header>
+      <h1>Krish Nisar</h1>
+      <div class="title">Aspiring Software Engineer & Entrepreneur</div>
+      <div class="contact-bar">
+        <span>📍 Mumbai, India</span>
+        <span>✉️ krish.nisar@work.gmail.com</span>
+        <a href="#">🔗 linkedin.com/in/krishnisar</a>
+        <a href="#">💻 github.com/Krishnisar</a>
+      </div>
+    </header>
+
+    <div class="grid">
+      <!-- Main Column -->
+      <section>
+        <h2>Experience</h2>
+        
+        <div class="job">
+          <div class="job-header">
+            <span class="company">Raashi & Nirzari</span>
+            <span class="date">2023 – Present</span>
+          </div>
+          <div class="role"> Frontend Developer</div>
+          <ul>
+            <li>Engineered responsive web applications serving 100+ active daily users.</li>
+            <li>created a webpage for our shops to attract more customers which increased sales</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="job-header">
+            <span class="company">A Fitness App</span>
+            <span class="date">2026 – present</span>
+          </div>
+          <div class="role">Entrepreneur</div>
+          <ul>
+            <li>Developed real-time dashboard analytical app using AI, Python, React and dynamic REST and FAST APIs.</li>
+            <li>Collaborated with many researchers and doctors to build an accessible, custom component library for accurate results.</li>
+            <li>soon will launch a Wearable</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Sidebar Column -->
+      <aside>
+        <section style="margin-bottom: 2rem;">
+          <h2>Skills</h2>
+          <div class="badges">
+            <span class="badge">JavaScript</span>
+            <span class="badge">Python</span>
+            <span class="badge">Prompt Egineering</span>
+            <span class="badge">MERN</span>
+            <span class="badge">HTML5/CSS3</span>
+            <span class="badge">Git</span>
+            <span class="badge">REST APIs</span>
+            <span class="badge">SQLs</span>
+          </div>
+        </section>
+
+        <section>
+          <h2>Education</h2>
+          <div class="edu-item">
+            <div class="edu-degree">B.Tech Computer Engineering</div>
+            <div class="edu-school">Mumbai University • 2025 – 2029</div>
+          </div>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+</body>
+</html>
